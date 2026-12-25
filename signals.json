@@ -22,5 +22,29 @@
   "stop": 0.00836,
   "target": 0.009680000000000001,
   "result": null
+ },
+ {
+  "symbol": "AEROUSDT",
+  "time": 1798195500000,
+  "entry": 0.4301,
+  "stop": 0.4145,
+  "target": 0.4613,
+  "result": null
+ },
+ {
+  "symbol": "DOTUSDT",
+  "time": 1798195500000,
+  "entry": 0.579,
+  "stop": 0.5674199999999999,
+  "target": 0.60216,
+  "result": null
+ },
+ {
+  "symbol": "UNIUSDT",
+  "time": 1798195500000,
+  "entry": 4.602,
+  "stop": 4.50996,
+  "target": 4.78608,
+  "result": null
  }
 ]
