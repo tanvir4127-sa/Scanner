@@ -5,7 +5,7 @@
   "entry": 30.92,
   "stop": 30.3016,
   "target": 32.156800000000004,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "MONUSDT",
@@ -29,7 +29,7 @@
   "entry": 0.4301,
   "stop": 0.4145,
   "target": 0.4613,
-  "result": null
+  "result": -3.83
  },
  {
   "symbol": "DOTUSDT",
@@ -37,7 +37,7 @@
   "entry": 0.579,
   "stop": 0.5674199999999999,
   "target": 0.60216,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "UNIUSDT",
@@ -45,7 +45,7 @@
   "entry": 4.602,
   "stop": 4.50996,
   "target": 4.78608,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "ALLOUSDT",
