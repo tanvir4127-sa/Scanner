@@ -94,5 +94,29 @@
   "stop": 800.5,
   "target": 855.6999999999998,
   "result": null
+ },
+ {
+  "symbol": "MSTRBUSDT",
+  "time": 1798236900000,
+  "entry": 66.65,
+  "stop": 65.31700000000001,
+  "target": 69.316,
+  "result": null
+ },
+ {
+  "symbol": "CRCLBUSDT",
+  "time": 1798236900000,
+  "entry": 48.26,
+  "stop": 47.294799999999995,
+  "target": 50.1904,
+  "result": null
+ },
+ {
+  "symbol": "ENAUSDT",
+  "time": 1798236900000,
+  "entry": 0.1299,
+  "stop": 0.127,
+  "target": 0.13569999999999996,
+  "result": null
  }
 ]
