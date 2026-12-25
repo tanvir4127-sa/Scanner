@@ -118,5 +118,13 @@
   "stop": 0.127,
   "target": 0.13569999999999996,
   "result": null
+ },
+ {
+  "symbol": "TAOUSDT",
+  "time": 1798240500000,
+  "entry": 173.9,
+  "stop": 170.3,
+  "target": 181.1,
+  "result": null
  }
 ]
