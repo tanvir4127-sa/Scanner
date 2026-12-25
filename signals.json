@@ -62,5 +62,13 @@
   "stop": 0.3555,
   "target": 0.39360000000000006,
   "result": null
+ },
+ {
+  "symbol": "FETUSDT",
+  "time": 1798231500000,
+  "entry": 0.0813,
+  "stop": 0.079674,
+  "target": 0.084552,
+  "result": null
  }
 ]
