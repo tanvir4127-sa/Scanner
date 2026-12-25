@@ -46,5 +46,13 @@
   "stop": 4.50996,
   "target": 4.78608,
   "result": null
+ },
+ {
+  "symbol": "ALLOUSDT",
+  "time": 1798200000000,
+  "entry": 0.1741,
+  "stop": 0.1681,
+  "target": 0.18610000000000002,
+  "result": null
  }
 ]
