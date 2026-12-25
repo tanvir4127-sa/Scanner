@@ -70,5 +70,29 @@
   "stop": 0.079674,
   "target": 0.084552,
   "result": null
+ },
+ {
+  "symbol": "SOXLBUSDT",
+  "time": 1798235100000,
+  "entry": 38.34,
+  "stop": 37.5732,
+  "target": 39.8736,
+  "result": null
+ },
+ {
+  "symbol": "REDUSDT",
+  "time": 1798235100000,
+  "entry": 0.08385,
+  "stop": 0.082173,
+  "target": 0.08720399999999999,
+  "result": null
+ },
+ {
+  "symbol": "ZECUSDT",
+  "time": 1798235100000,
+  "entry": 818.9,
+  "stop": 800.5,
+  "target": 855.6999999999998,
+  "result": null
  }
 ]
