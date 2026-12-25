@@ -6,5 +6,21 @@
   "stop": 30.3016,
   "target": 32.156800000000004,
   "result": null
+ },
+ {
+  "symbol": "MONUSDT",
+  "time": 1798192800000,
+  "entry": 0.009604,
+  "stop": 0.0091238,
+  "target": 0.0105644,
+  "result": null
+ },
+ {
+  "symbol": "HOMEUSDT",
+  "time": 1798192800000,
+  "entry": 0.0088,
+  "stop": 0.00836,
+  "target": 0.009680000000000001,
+  "result": null
  }
 ]
