@@ -54,5 +54,13 @@
   "stop": 0.1681,
   "target": 0.18610000000000002,
   "result": null
+ },
+ {
+  "symbol": "FRAXUSDT",
+  "time": 1798213500000,
+  "entry": 0.3682,
+  "stop": 0.3555,
+  "target": 0.39360000000000006,
+  "result": null
  }
 ]
