@@ -1,1 +1,10 @@
-[]
+[
+ {
+  "symbol": "DASHUSDT",
+  "time": 1798190100000,
+  "entry": 30.92,
+  "stop": 30.3016,
+  "target": 32.156800000000004,
+  "result": null
+ }
+]
