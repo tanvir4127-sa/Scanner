@@ -126,5 +126,13 @@
   "stop": 170.3,
   "target": 181.1,
   "result": null
+ },
+ {
+  "symbol": "FORMUSDT",
+  "time": 1798242300000,
+  "entry": 0.1221,
+  "stop": 0.119658,
+  "target": 0.126984,
+  "result": null
  }
 ]
