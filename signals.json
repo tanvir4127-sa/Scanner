@@ -53,7 +53,7 @@
   "entry": 0.1741,
   "stop": 0.1681,
   "target": 0.18610000000000002,
-  "result": null
+  "result": -3.65
  },
  {
   "symbol": "FRAXUSDT",
@@ -142,5 +142,13 @@
   "stop": 0.0203205,
   "target": 0.023529,
   "result": -5.2
+ },
+ {
+  "symbol": "AAVEUSDT",
+  "time": 1798277400000,
+  "entry": 94.68,
+  "stop": 92.7864,
+  "target": 98.4672,
+  "result": null
  }
 ]
