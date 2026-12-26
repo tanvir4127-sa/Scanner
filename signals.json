@@ -197,6 +197,14 @@
   "entry": 0.00923,
   "stop": 0.0087685,
   "target": 0.010153,
+  "result": 9.8
+ },
+ {
+  "symbol": "PIXELUSDT",
+  "time": 1798308000000,
+  "entry": 0.00255,
+  "stop": 0.00246,
+  "target": 0.0027300000000000007,
   "result": null
  }
 ]
