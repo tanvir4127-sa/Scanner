@@ -174,5 +174,13 @@
   "stop": 1543.4804,
   "target": 1637.9792,
   "result": null
+ },
+ {
+  "symbol": "MONUSDT",
+  "time": 1798297200000,
+  "entry": 0.008987,
+  "stop": 0.008715,
+  "target": 0.009531,
+  "result": null
  }
 ]
