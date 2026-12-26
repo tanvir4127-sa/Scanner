@@ -190,5 +190,13 @@
   "stop": 0.1069,
   "target": 0.11559999999999998,
   "result": null
+ },
+ {
+  "symbol": "DYMUSDT",
+  "time": 1798304400000,
+  "entry": 0.00923,
+  "stop": 0.0087685,
+  "target": 0.010153,
+  "result": null
  }
 ]
