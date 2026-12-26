@@ -133,7 +133,7 @@
   "entry": 0.1221,
   "stop": 0.119658,
   "target": 0.126984,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "ZKCUSDT",
@@ -141,6 +141,6 @@
   "entry": 0.02139,
   "stop": 0.0203205,
   "target": 0.023529,
-  "result": null
+  "result": -5.2
  }
 ]
