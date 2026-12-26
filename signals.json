@@ -150,5 +150,29 @@
   "stop": 92.7864,
   "target": 98.4672,
   "result": null
+ },
+ {
+  "symbol": "NVDABUSDT",
+  "time": 1798282800000,
+  "entry": 140.84,
+  "stop": 138.0232,
+  "target": 146.4736,
+  "result": null
+ },
+ {
+  "symbol": "LTCUSDT",
+  "time": 1798282800000,
+  "entry": 42.14,
+  "stop": 41.2972,
+  "target": 43.8256,
+  "result": null
+ },
+ {
+  "symbol": "ETHUSDT",
+  "time": 1798282800000,
+  "entry": 1574.98,
+  "stop": 1543.4804,
+  "target": 1637.9792,
+  "result": null
  }
 ]
