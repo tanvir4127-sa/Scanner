@@ -206,5 +206,13 @@
   "stop": 0.00246,
   "target": 0.0027300000000000007,
   "result": -3.73
+ },
+ {
+  "symbol": "AIGENSYNUSDT",
+  "time": 1798328700000,
+  "entry": 0.01214,
+  "stop": 0.0118972,
+  "target": 0.0126256,
+  "result": null
  }
 ]
