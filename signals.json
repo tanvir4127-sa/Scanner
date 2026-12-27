@@ -302,5 +302,13 @@
   "stop": 0.1129,
   "target": 0.12279999999999999,
   "result": null
+ },
+ {
+  "symbol": "PUMPUSDT",
+  "time": 1798385400000,
+  "entry": 0.003218,
+  "stop": 0.003144,
+  "target": 0.0033659999999999996,
+  "result": null
  }
 ]
