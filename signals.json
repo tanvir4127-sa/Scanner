@@ -261,7 +261,7 @@
   "entry": 184.0,
   "stop": 180.32,
   "target": 191.36,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "ENAUSDT",
@@ -325,7 +325,7 @@
   "entry": 70.31,
   "stop": 68.9038,
   "target": 73.1224,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "ZECUSDT",
@@ -357,6 +357,6 @@
   "entry": 39.21,
   "stop": 38.25,
   "target": 41.13,
-  "result": null
+  "result": -2.65
  }
 ]
