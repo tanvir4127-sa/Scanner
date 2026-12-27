@@ -310,5 +310,13 @@
   "stop": 0.003144,
   "target": 0.0033659999999999996,
   "result": null
+ },
+ {
+  "symbol": "API3USDT",
+  "time": 1798392600000,
+  "entry": 0.1497,
+  "stop": 0.146706,
+  "target": 0.155688,
+  "result": null
  }
 ]
