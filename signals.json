@@ -149,7 +149,7 @@
   "entry": 94.68,
   "stop": 92.7864,
   "target": 98.4672,
-  "result": null
+  "result": 1.03
  },
  {
   "symbol": "NVDABUSDT",
@@ -269,6 +269,14 @@
   "entry": 0.1298,
   "stop": 0.12720399999999998,
   "target": 0.134992,
+  "result": null
+ },
+ {
+  "symbol": "TRXUSDT",
+  "time": 1798363800000,
+  "entry": 0.2874,
+  "stop": 0.28165199999999996,
+  "target": 0.298896,
   "result": null
  }
 ]
