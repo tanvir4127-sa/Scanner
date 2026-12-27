@@ -214,5 +214,21 @@
   "stop": 0.0118972,
   "target": 0.0126256,
   "result": null
+ },
+ {
+  "symbol": "SAHARAUSDT",
+  "time": 1798330500000,
+  "entry": 0.0041,
+  "stop": 0.00395,
+  "target": 0.0044,
+  "result": null
+ },
+ {
+  "symbol": "IDUSDT",
+  "time": 1798330500000,
+  "entry": 0.0205,
+  "stop": 0.019475,
+  "target": 0.022550000000000004,
+  "result": null
  }
 ]
