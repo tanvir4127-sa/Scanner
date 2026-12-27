@@ -286,5 +286,13 @@
   "stop": 4.162,
   "target": 4.747000000000001,
   "result": null
+ },
+ {
+  "symbol": "MIRAUSDT",
+  "time": 1798377300000,
+  "entry": 0.02757,
+  "stop": 0.0261915,
+  "target": 0.030327000000000003,
+  "result": null
  }
 ]
