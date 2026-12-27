@@ -278,5 +278,13 @@
   "stop": 0.28165199999999996,
   "target": 0.298896,
   "result": null
+ },
+ {
+  "symbol": "PROMUSDT",
+  "time": 1798371900000,
+  "entry": 4.357,
+  "stop": 4.162,
+  "target": 4.747000000000001,
+  "result": null
  }
 ]
