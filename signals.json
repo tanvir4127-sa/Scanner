@@ -237,7 +237,7 @@
   "entry": 0.056,
   "stop": 0.0532,
   "target": 0.06160000000000001,
-  "result": null
+  "result": -5.2
  },
  {
   "symbol": "STRKUSDT",
@@ -245,6 +245,14 @@
   "entry": 0.06711,
   "stop": 0.0637545,
   "target": 0.07382100000000001,
+  "result": null
+ },
+ {
+  "symbol": "EULUSDT",
+  "time": 1798356600000,
+  "entry": 0.75,
+  "stop": 0.7124999999999999,
+  "target": 0.8250000000000001,
   "result": null
  }
 ]
