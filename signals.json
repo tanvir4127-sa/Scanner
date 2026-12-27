@@ -350,5 +350,13 @@
   "stop": 0.1465,
   "target": 0.15610000000000002,
   "result": null
+ },
+ {
+  "symbol": "SOXLBUSDT",
+  "time": 1798407900000,
+  "entry": 39.21,
+  "stop": 38.25,
+  "target": 41.13,
+  "result": null
  }
 ]
