@@ -253,7 +253,7 @@
   "entry": 0.75,
   "stop": 0.7124999999999999,
   "target": 0.8250000000000001,
-  "result": null
+  "result": -5.2
  },
  {
   "symbol": "TAOUSDT",
@@ -261,6 +261,14 @@
   "entry": 184.0,
   "stop": 180.32,
   "target": 191.36,
+  "result": null
+ },
+ {
+  "symbol": "ENAUSDT",
+  "time": 1798362000000,
+  "entry": 0.1298,
+  "stop": 0.12720399999999998,
+  "target": 0.134992,
   "result": null
  }
 ]
