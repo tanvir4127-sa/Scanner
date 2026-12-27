@@ -293,7 +293,7 @@
   "entry": 0.02757,
   "stop": 0.0261915,
   "target": 0.030327000000000003,
-  "result": null
+  "result": -5.2
  },
  {
   "symbol": "COWUSDT",
@@ -301,7 +301,7 @@
   "entry": 0.1162,
   "stop": 0.1129,
   "target": 0.12279999999999999,
-  "result": null
+  "result": -3.04
  },
  {
   "symbol": "PUMPUSDT",
