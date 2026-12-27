@@ -342,5 +342,13 @@
   "stop": 94.178,
   "target": 99.944,
   "result": null
+ },
+ {
+  "symbol": "DIAUSDT",
+  "time": 1798402500000,
+  "entry": 0.1497,
+  "stop": 0.1465,
+  "target": 0.15610000000000002,
+  "result": null
  }
 ]
