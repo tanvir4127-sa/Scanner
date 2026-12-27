@@ -238,5 +238,13 @@
   "stop": 0.0532,
   "target": 0.06160000000000001,
   "result": null
+ },
+ {
+  "symbol": "STRKUSDT",
+  "time": 1798353900000,
+  "entry": 0.06711,
+  "stop": 0.0637545,
+  "target": 0.07382100000000001,
+  "result": null
  }
 ]
