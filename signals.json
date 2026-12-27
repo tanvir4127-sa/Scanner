@@ -157,7 +157,7 @@
   "entry": 140.84,
   "stop": 138.0232,
   "target": 146.4736,
-  "result": null
+  "result": 0.56
  },
  {
   "symbol": "LTCUSDT",
@@ -165,7 +165,7 @@
   "entry": 42.14,
   "stop": 41.2972,
   "target": 43.8256,
-  "result": null
+  "result": 0.77
  },
  {
   "symbol": "ETHUSDT",
@@ -173,7 +173,7 @@
   "entry": 1574.98,
   "stop": 1543.4804,
   "target": 1637.9792,
-  "result": null
+  "result": 0.93
  },
  {
   "symbol": "MONUSDT",
