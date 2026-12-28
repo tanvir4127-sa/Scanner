@@ -421,6 +421,14 @@
   "entry": 0.003302,
   "stop": 0.003204,
   "target": 0.003498,
+  "result": 5.74
+ },
+ {
+  "symbol": "HUMAUSDT",
+  "time": 1798492500000,
+  "entry": 0.00587,
+  "stop": 0.0055765,
+  "target": 0.006457000000000001,
   "result": null
  }
 ]
