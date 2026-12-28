@@ -358,5 +358,13 @@
   "stop": 38.25,
   "target": 41.13,
   "result": -2.65
+ },
+ {
+  "symbol": "CATIUSDT",
+  "time": 1798425000000,
+  "entry": 0.04597,
+  "stop": 0.04477,
+  "target": 0.04836999999999999,
+  "result": null
  }
 ]
