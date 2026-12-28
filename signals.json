@@ -406,5 +406,13 @@
   "stop": 4.10115,
   "target": 4.7487,
   "result": null
+ },
+ {
+  "symbol": "QNTUSDT",
+  "time": 1798488000000,
+  "entry": 115.05,
+  "stop": 112.749,
+  "target": 119.652,
+  "result": null
  }
 ]
