@@ -374,5 +374,13 @@
   "stop": 0.1022,
   "target": 0.11029999999999998,
   "result": null
+ },
+ {
+  "symbol": "BTCUSDT",
+  "time": 1798464600000,
+  "entry": 48534.18,
+  "stop": 47563.496399999996,
+  "target": 50475.5472,
+  "result": null
  }
 ]
