@@ -477,7 +477,7 @@
   "entry": 180.6,
   "stop": 176.988,
   "target": 187.824,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "INITUSDT",
@@ -485,6 +485,14 @@
   "entry": 0.26155,
   "stop": 0.25128,
   "target": 0.28209,
+  "result": null
+ },
+ {
+  "symbol": "EDENUSDT",
+  "time": 1798530300000,
+  "entry": 0.05005,
+  "stop": 0.04754749999999999,
+  "target": 0.055055,
   "result": null
  }
 ]
