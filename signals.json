@@ -478,5 +478,13 @@
   "stop": 176.988,
   "target": 187.824,
   "result": null
+ },
+ {
+  "symbol": "INITUSDT",
+  "time": 1798525800000,
+  "entry": 0.26155,
+  "stop": 0.25128,
+  "target": 0.28209,
+  "result": null
  }
 ]
