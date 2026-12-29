@@ -373,7 +373,7 @@
   "entry": 0.1049,
   "stop": 0.1022,
   "target": 0.11029999999999998,
-  "result": null
+  "result": 4.95
  },
  {
   "symbol": "BTCUSDT",
@@ -397,7 +397,7 @@
   "entry": 6.31,
   "stop": 6.03,
   "target": 6.869999999999997,
-  "result": null
+  "result": -4.64
  },
  {
   "symbol": "PROMUSDT",
@@ -413,7 +413,7 @@
   "entry": 115.05,
   "stop": 112.749,
   "target": 119.652,
-  "result": null
+  "result": 3.8
  },
  {
   "symbol": "PUMPUSDT",
@@ -453,6 +453,22 @@
   "entry": 0.1116,
   "stop": 0.109368,
   "target": 0.11606400000000001,
+  "result": null
+ },
+ {
+  "symbol": "CHIPUSDT",
+  "time": 1798513200000,
+  "entry": 0.01973,
+  "stop": 0.01907,
+  "target": 0.021050000000000006,
+  "result": null
+ },
+ {
+  "symbol": "PAXGUSDT",
+  "time": 1798513200000,
+  "entry": 3594.73,
+  "stop": 3522.8354,
+  "target": 3738.5192,
   "result": null
  }
 ]
