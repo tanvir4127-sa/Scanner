@@ -518,5 +518,13 @@
   "stop": 0.1074,
   "target": 0.11730000000000002,
   "result": null
+ },
+ {
+  "symbol": "JSTUSDT",
+  "time": 1798578900000,
+  "entry": 0.18269,
+  "stop": 0.17903619999999998,
+  "target": 0.1899976,
+  "result": null
  }
 ]
