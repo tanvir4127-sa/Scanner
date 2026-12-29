@@ -405,7 +405,7 @@
   "entry": 4.317,
   "stop": 4.10115,
   "target": 4.7487,
-  "result": null
+  "result": -3.65
  },
  {
   "symbol": "QNTUSDT",
@@ -445,7 +445,7 @@
   "entry": 97.17,
   "stop": 92.78,
   "target": 105.95,
-  "result": null
+  "result": -4.72
  },
  {
   "symbol": "XLMUSDT",
