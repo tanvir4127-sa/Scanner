@@ -429,6 +429,30 @@
   "entry": 0.00587,
   "stop": 0.0055765,
   "target": 0.006457000000000001,
+  "result": -5.2
+ },
+ {
+  "symbol": "NEARUSDT",
+  "time": 1798502400000,
+  "entry": 2.208,
+  "stop": 2.147,
+  "target": 2.330000000000001,
+  "result": null
+ },
+ {
+  "symbol": "AAVEUSDT",
+  "time": 1798502400000,
+  "entry": 97.17,
+  "stop": 92.78,
+  "target": 105.95,
+  "result": null
+ },
+ {
+  "symbol": "XLMUSDT",
+  "time": 1798501500000,
+  "entry": 0.1116,
+  "stop": 0.109368,
+  "target": 0.11606400000000001,
   "result": null
  }
 ]
