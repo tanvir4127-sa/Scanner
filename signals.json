@@ -557,7 +557,7 @@
   "entry": 0.01638,
   "stop": 0.015560999999999998,
   "target": 0.018018,
-  "result": null
+  "result": 9.8
  },
  {
   "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
@@ -565,6 +565,30 @@
   "entry": 0.6075,
   "stop": 0.577125,
   "target": 0.6682500000000001,
+  "result": null
+ },
+ {
+  "symbol": "DASHUSDT",
+  "time": 1798608600000,
+  "entry": 30.34,
+  "stop": 29.08,
+  "target": 32.86000000000001,
+  "result": null
+ },
+ {
+  "symbol": "SOLUSDT",
+  "time": 1798608600000,
+  "entry": 60.22,
+  "stop": 59.0156,
+  "target": 62.6288,
+  "result": null
+ },
+ {
+  "symbol": "ZECUSDT",
+  "time": 1798608600000,
+  "entry": 929.5,
+  "stop": 883.025,
+  "target": 1022.45,
   "result": null
  }
 ]
