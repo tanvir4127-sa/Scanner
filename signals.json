@@ -565,7 +565,7 @@
   "entry": 0.6075,
   "stop": 0.577125,
   "target": 0.6682500000000001,
-  "result": null
+  "result": -5.2
  },
  {
   "symbol": "DASHUSDT",
@@ -637,6 +637,14 @@
   "entry": 0.4482,
   "stop": 0.43923599999999996,
   "target": 0.466128,
+  "result": null
+ },
+ {
+  "symbol": "MUBUSDT",
+  "time": 1798632000000,
+  "entry": 718.79,
+  "stop": 704.4141999999999,
+  "target": 747.5416,
   "result": null
  }
 ]
