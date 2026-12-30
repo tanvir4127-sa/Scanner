@@ -461,7 +461,7 @@
   "entry": 0.01973,
   "stop": 0.01907,
   "target": 0.021050000000000006,
-  "result": null
+  "result": -0.4
  },
  {
   "symbol": "PAXGUSDT",
@@ -549,6 +549,14 @@
   "entry": 0.06374,
   "stop": 0.060553,
   "target": 0.07011400000000001,
+  "result": null
+ },
+ {
+  "symbol": "CETUSUSDT",
+  "time": 1798601400000,
+  "entry": 0.01638,
+  "stop": 0.015560999999999998,
+  "target": 0.018018,
   "result": null
  }
 ]
