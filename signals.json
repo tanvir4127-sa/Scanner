@@ -469,7 +469,7 @@
   "entry": 3594.73,
   "stop": 3522.8354,
   "target": 3738.5192,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "TAOUSDT",
@@ -533,6 +533,14 @@
   "entry": 3543.81,
   "stop": 3472.9338,
   "target": 3685.5624000000003,
+  "result": null
+ },
+ {
+  "symbol": "HOMEUSDT",
+  "time": 1798596000000,
+  "entry": 0.01611,
+  "stop": 0.015304499999999999,
+  "target": 0.017721,
   "result": null
  }
 ]
