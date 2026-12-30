@@ -549,7 +549,7 @@
   "entry": 0.06374,
   "stop": 0.060553,
   "target": 0.07011400000000001,
-  "result": null
+  "result": 9.8
  },
  {
   "symbol": "CETUSUSDT",
@@ -613,7 +613,7 @@
   "entry": 0.0245,
   "stop": 0.02389,
   "target": 0.02572,
-  "result": null
+  "result": 4.78
  },
  {
   "symbol": "SUPERUSDT",
@@ -654,5 +654,29 @@
   "stop": 0.145628,
   "target": 0.15454400000000001,
   "result": -2.2
+ },
+ {
+  "symbol": "ZENUSDT",
+  "time": 1798641000000,
+  "entry": 3.646,
+  "stop": 3.558,
+  "target": 3.822,
+  "result": null
+ },
+ {
+  "symbol": "ROBOUSDT",
+  "time": 1798641000000,
+  "entry": 0.00291,
+  "stop": 0.00278,
+  "target": 0.0031699999999999996,
+  "result": null
+ },
+ {
+  "symbol": "UNIUSDT",
+  "time": 1798641000000,
+  "entry": 4.807,
+  "stop": 4.664,
+  "target": 5.093000000000002,
+  "result": null
  }
 ]
