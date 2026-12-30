@@ -558,5 +558,13 @@
   "stop": 0.015560999999999998,
   "target": 0.018018,
   "result": null
+ },
+ {
+  "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+  "time": 1798605000000,
+  "entry": 0.6075,
+  "stop": 0.577125,
+  "target": 0.6682500000000001,
+  "result": null
  }
 ]
