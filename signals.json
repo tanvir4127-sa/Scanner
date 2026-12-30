@@ -637,7 +637,7 @@
   "entry": 0.4482,
   "stop": 0.43923599999999996,
   "target": 0.466128,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "MUBUSDT",
@@ -685,6 +685,6 @@
   "entry": 0.1205,
   "stop": 0.1177,
   "target": 0.1261,
-  "result": null
+  "result": -2.52
  }
 ]
