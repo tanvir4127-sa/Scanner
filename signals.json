@@ -622,5 +622,21 @@
   "stop": 0.09984499999999999,
   "target": 0.11561,
   "result": 9.8
+ },
+ {
+  "symbol": "OPUSDT",
+  "time": 1798629300000,
+  "entry": 0.0644,
+  "stop": 0.0624,
+  "target": 0.0684,
+  "result": null
+ },
+ {
+  "symbol": "FILUSDT",
+  "time": 1798629300000,
+  "entry": 0.4482,
+  "stop": 0.43923599999999996,
+  "target": 0.466128,
+  "result": null
  }
 ]
