@@ -614,5 +614,13 @@
   "stop": 0.02389,
   "target": 0.02572,
   "result": null
+ },
+ {
+  "symbol": "SUPERUSDT",
+  "time": 1798624800000,
+  "entry": 0.1051,
+  "stop": 0.09984499999999999,
+  "target": 0.11561,
+  "result": null
  }
 ]
