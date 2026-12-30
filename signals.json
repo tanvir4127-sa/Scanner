@@ -646,5 +646,13 @@
   "stop": 704.4141999999999,
   "target": 747.5416,
   "result": null
+ },
+ {
+  "symbol": "REUSDT",
+  "time": 1798634700000,
+  "entry": 0.1486,
+  "stop": 0.145628,
+  "target": 0.15454400000000001,
+  "result": null
  }
 ]
