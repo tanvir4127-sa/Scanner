@@ -590,5 +590,21 @@
   "stop": 883.025,
   "target": 1022.45,
   "result": null
+ },
+ {
+  "symbol": "SKHYBUSDT",
+  "time": 1798611300000,
+  "entry": 118.11,
+  "stop": 115.7478,
+  "target": 122.8344,
+  "result": null
+ },
+ {
+  "symbol": "WLDUSDT",
+  "time": 1798611300000,
+  "entry": 0.25,
+  "stop": 0.2385,
+  "target": 0.273,
+  "result": null
  }
 ]
