@@ -526,5 +526,13 @@
   "stop": 0.17903619999999998,
   "target": 0.1899976,
   "result": null
+ },
+ {
+  "symbol": "XAUTUSDT",
+  "time": 1798592400000,
+  "entry": 3543.81,
+  "stop": 3472.9338,
+  "target": 3685.5624000000003,
+  "result": null
  }
 ]
