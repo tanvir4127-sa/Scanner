@@ -686,5 +686,29 @@
   "stop": 0.1177,
   "target": 0.1261,
   "result": -2.52
+ },
+ {
+  "symbol": "PEPEUSDT",
+  "time": 1798668900000,
+  "entry": 3.92e-06,
+  "stop": 3.8e-06,
+  "target": 4.159999999999999e-06,
+  "result": null
+ },
+ {
+  "symbol": "ENAUSDT",
+  "time": 1798668900000,
+  "entry": 0.1282,
+  "stop": 0.12179,
+  "target": 0.14102000000000003,
+  "result": null
+ },
+ {
+  "symbol": "AAVEUSDT",
+  "time": 1798668900000,
+  "entry": 95.76,
+  "stop": 92.08,
+  "target": 103.12000000000003,
+  "result": null
  }
 ]
