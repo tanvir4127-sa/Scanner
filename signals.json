@@ -533,7 +533,7 @@
   "entry": 3543.81,
   "stop": 3472.9338,
   "target": 3685.5624000000003,
-  "result": null
+  "result": -0.95
  },
  {
   "symbol": "HOMEUSDT",
@@ -629,7 +629,7 @@
   "entry": 0.0644,
   "stop": 0.0624,
   "target": 0.0684,
-  "result": null
+  "result": 6.01
  },
  {
   "symbol": "FILUSDT",
@@ -733,6 +733,30 @@
   "entry": 5.712,
   "stop": 5.591,
   "target": 5.953999999999999,
+  "result": null
+ },
+ {
+  "symbol": "NIGHTUSDT",
+  "time": 1798680600000,
+  "entry": 0.04498,
+  "stop": 0.04276,
+  "target": 0.04942,
+  "result": null
+ },
+ {
+  "symbol": "SOMIUSDT",
+  "time": 1798680600000,
+  "entry": 0.1883,
+  "stop": 0.178885,
+  "target": 0.20713,
+  "result": null
+ },
+ {
+  "symbol": "MINIMAXBUSDT",
+  "time": 1798680600000,
+  "entry": 24.74,
+  "stop": 24.245199999999997,
+  "target": 25.729599999999998,
   "result": null
  }
 ]
