@@ -605,7 +605,7 @@
   "entry": 0.25,
   "stop": 0.2385,
   "target": 0.273,
-  "result": null
+  "result": 2.76
  },
  {
   "symbol": "XPLUSDT",
@@ -765,7 +765,7 @@
   "entry": 0.001334,
   "stop": 0.0012672999999999999,
   "target": 0.0014674,
-  "result": null
+  "result": -5.2
  },
  {
   "symbol": "CTSIUSDT",
