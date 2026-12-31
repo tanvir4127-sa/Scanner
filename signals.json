@@ -589,7 +589,7 @@
   "entry": 929.5,
   "stop": 883.025,
   "target": 1022.45,
-  "result": null
+  "result": 9.8
  },
  {
   "symbol": "SKHYBUSDT",
@@ -765,6 +765,14 @@
   "entry": 0.001334,
   "stop": 0.0012672999999999999,
   "target": 0.0014674,
+  "result": null
+ },
+ {
+  "symbol": "CTSIUSDT",
+  "time": 1798694100000,
+  "entry": 0.01797,
+  "stop": 0.01754,
+  "target": 0.01883,
   "result": null
  }
 ]
