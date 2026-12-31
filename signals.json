@@ -789,7 +789,7 @@
   "entry": 0.4049,
   "stop": 0.396802,
   "target": 0.42109599999999997,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "EIGENUSDT",
@@ -797,7 +797,7 @@
   "entry": 0.0715,
   "stop": 0.0692,
   "target": 0.07609999999999999,
-  "result": null
+  "result": -3.42
  },
  {
   "symbol": "SOLUSDT",
@@ -821,7 +821,7 @@
   "entry": 4.176,
   "stop": 3.9672,
   "target": 4.5936,
-  "result": null
+  "result": -5.2
  },
  {
   "symbol": "SPCXBUSDT",
