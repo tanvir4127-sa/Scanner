@@ -677,7 +677,7 @@
   "entry": 4.807,
   "stop": 4.664,
   "target": 5.093000000000002,
-  "result": null
+  "result": 3.27
  },
  {
   "symbol": "ALGOUSDT",
@@ -821,6 +821,22 @@
   "entry": 4.176,
   "stop": 3.9672,
   "target": 4.5936,
+  "result": null
+ },
+ {
+  "symbol": "SPCXBUSDT",
+  "time": 1798727400000,
+  "entry": 151.96,
+  "stop": 148.9208,
+  "target": 158.03840000000002,
+  "result": null
+ },
+ {
+  "symbol": "GOOGLBUSDT",
+  "time": 1798727400000,
+  "entry": 280.78,
+  "stop": 275.16439999999994,
+  "target": 292.0112,
   "result": null
  }
 ]
