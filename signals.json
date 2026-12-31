@@ -693,7 +693,7 @@
   "entry": 3.92e-06,
   "stop": 3.8e-06,
   "target": 4.159999999999999e-06,
-  "result": null
+  "result": -3.26
  },
  {
   "symbol": "ENAUSDT",
@@ -725,7 +725,7 @@
   "entry": 0.544,
   "stop": 0.53312,
   "target": 0.56576,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "AVAXUSDT",
@@ -733,7 +733,7 @@
   "entry": 5.712,
   "stop": 5.591,
   "target": 5.953999999999999,
-  "result": null
+  "result": -2.32
  },
  {
   "symbol": "NIGHTUSDT",
@@ -805,7 +805,7 @@
   "entry": 62.27,
   "stop": 61.0246,
   "target": 64.7608,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "ZROUSDT",
@@ -813,7 +813,7 @@
   "entry": 0.613,
   "stop": 0.599,
   "target": 0.641,
-  "result": null
+  "result": -2.48
  },
  {
   "symbol": "BANANAUSDT",
