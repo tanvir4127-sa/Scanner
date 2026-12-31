@@ -710,5 +710,29 @@
   "stop": 92.08,
   "target": 103.12000000000003,
   "result": null
+ },
+ {
+  "symbol": "CRCLBUSDT",
+  "time": 1798677000000,
+  "entry": 44.82,
+  "stop": 43.9236,
+  "target": 46.6128,
+  "result": null
+ },
+ {
+  "symbol": "DOTUSDT",
+  "time": 1798677000000,
+  "entry": 0.544,
+  "stop": 0.53312,
+  "target": 0.56576,
+  "result": null
+ },
+ {
+  "symbol": "AVAXUSDT",
+  "time": 1798677000000,
+  "entry": 5.712,
+  "stop": 5.591,
+  "target": 5.953999999999999,
+  "result": null
  }
 ]
