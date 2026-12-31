@@ -773,6 +773,14 @@
   "entry": 0.01797,
   "stop": 0.01754,
   "target": 0.01883,
+  "result": -2.59
+ },
+ {
+  "symbol": "YBUSDT",
+  "time": 1798704900000,
+  "entry": 0.067,
+  "stop": 0.06365,
+  "target": 0.07370000000000002,
   "result": null
  }
 ]
