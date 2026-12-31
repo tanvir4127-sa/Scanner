@@ -790,5 +790,13 @@
   "stop": 0.396802,
   "target": 0.42109599999999997,
   "result": null
+ },
+ {
+  "symbol": "EIGENUSDT",
+  "time": 1798713000000,
+  "entry": 0.0715,
+  "stop": 0.0692,
+  "target": 0.07609999999999999,
+  "result": null
  }
 ]
