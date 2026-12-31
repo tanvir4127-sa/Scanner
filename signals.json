@@ -749,7 +749,7 @@
   "entry": 0.1883,
   "stop": 0.178885,
   "target": 0.20713,
-  "result": null
+  "result": 9.8
  },
  {
   "symbol": "MINIMAXBUSDT",
@@ -757,6 +757,6 @@
   "entry": 24.74,
   "stop": 24.245199999999997,
   "target": 25.729599999999998,
-  "result": null
+  "result": -2.2
  }
 ]
