@@ -814,5 +814,13 @@
   "stop": 0.599,
   "target": 0.641,
   "result": null
+ },
+ {
+  "symbol": "BANANAUSDT",
+  "time": 1798724700000,
+  "entry": 4.176,
+  "stop": 3.9672,
+  "target": 4.5936,
+  "result": null
  }
 ]
