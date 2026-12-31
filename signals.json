@@ -741,7 +741,7 @@
   "entry": 0.04498,
   "stop": 0.04276,
   "target": 0.04942,
-  "result": null
+  "result": -5.14
  },
  {
   "symbol": "SOMIUSDT",
@@ -797,6 +797,22 @@
   "entry": 0.0715,
   "stop": 0.0692,
   "target": 0.07609999999999999,
+  "result": null
+ },
+ {
+  "symbol": "SOLUSDT",
+  "time": 1798721100000,
+  "entry": 62.27,
+  "stop": 61.0246,
+  "target": 64.7608,
+  "result": null
+ },
+ {
+  "symbol": "ZROUSDT",
+  "time": 1798721100000,
+  "entry": 0.613,
+  "stop": 0.599,
+  "target": 0.641,
   "result": null
  }
 ]
