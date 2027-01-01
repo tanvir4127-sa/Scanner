@@ -982,5 +982,13 @@
   "stop": 150.92,
   "target": 160.16,
   "result": null
+ },
+ {
+  "symbol": "SPELLUSDT",
+  "time": 1798832700000,
+  "entry": 5.23e-05,
+  "stop": 5.03e-05,
+  "target": 5.6299999999999986e-05,
+  "result": null
  }
 ]
