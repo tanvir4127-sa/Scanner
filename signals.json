@@ -942,5 +942,13 @@
   "stop": 41.16,
   "target": 43.68,
   "result": null
+ },
+ {
+  "symbol": "AAVEUSDT",
+  "time": 1798821000000,
+  "entry": 98.35,
+  "stop": 95.71,
+  "target": 103.62999999999998,
+  "result": null
  }
 ]
