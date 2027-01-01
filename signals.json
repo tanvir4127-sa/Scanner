@@ -877,7 +877,7 @@
   "entry": 115.96,
   "stop": 113.6408,
   "target": 120.5984,
-  "result": null
+  "result": 3.8
  },
  {
   "symbol": "TIAUSDT",
@@ -925,7 +925,7 @@
   "entry": 0.003651,
   "stop": 0.003568,
   "target": 0.003817,
-  "result": null
+  "result": 4.35
  },
  {
   "symbol": "INJUSDT",
