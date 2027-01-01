@@ -846,5 +846,21 @@
   "stop": 0.17395,
   "target": 0.1846,
   "result": -2.2
+ },
+ {
+  "symbol": "ZKPUSDT",
+  "time": 1798785000000,
+  "entry": 0.0248,
+  "stop": 0.0239,
+  "target": 0.0266,
+  "result": null
+ },
+ {
+  "symbol": "ZECUSDT",
+  "time": 1798785000000,
+  "entry": 1017.9,
+  "stop": 997.5419999999999,
+  "target": 1058.616,
+  "result": null
  }
 ]
