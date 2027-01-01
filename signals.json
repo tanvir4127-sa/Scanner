@@ -934,5 +934,13 @@
   "stop": 5.0371999999999995,
   "target": 5.3456,
   "result": null
+ },
+ {
+  "symbol": "SOXSBUSDT",
+  "time": 1798812900000,
+  "entry": 42.0,
+  "stop": 41.16,
+  "target": 43.68,
+  "result": null
  }
 ]
