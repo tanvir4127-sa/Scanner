@@ -869,6 +869,30 @@
   "entry": 0.1229,
   "stop": 0.120442,
   "target": 0.127816,
+  "result": 3.8
+ },
+ {
+  "symbol": "QNTUSDT",
+  "time": 1798801200000,
+  "entry": 115.96,
+  "stop": 113.6408,
+  "target": 120.5984,
+  "result": null
+ },
+ {
+  "symbol": "TIAUSDT",
+  "time": 1798801200000,
+  "entry": 0.2643,
+  "stop": 0.2548,
+  "target": 0.28329999999999983,
+  "result": null
+ },
+ {
+  "symbol": "NEARUSDT",
+  "time": 1798801200000,
+  "entry": 2.68,
+  "stop": 2.612,
+  "target": 2.8160000000000003,
   "result": null
  }
 ]
