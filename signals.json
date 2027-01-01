@@ -894,5 +894,13 @@
   "stop": 2.612,
   "target": 2.8160000000000003,
   "result": null
+ },
+ {
+  "symbol": "AEROUSDT",
+  "time": 1798803900000,
+  "entry": 0.4098,
+  "stop": 0.401604,
+  "target": 0.426192,
+  "result": null
  }
 ]
