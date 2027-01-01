@@ -902,5 +902,13 @@
   "stop": 0.401604,
   "target": 0.426192,
   "result": null
+ },
+ {
+  "symbol": "HEMIUSDT",
+  "time": 1798806600000,
+  "entry": 0.00256,
+  "stop": 0.002432,
+  "target": 0.0028160000000000004,
+  "result": null
  }
 ]
