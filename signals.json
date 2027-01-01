@@ -862,5 +862,13 @@
   "stop": 997.5419999999999,
   "target": 1058.616,
   "result": null
+ },
+ {
+  "symbol": "ENAUSDT",
+  "time": 1798792200000,
+  "entry": 0.1229,
+  "stop": 0.120442,
+  "target": 0.127816,
+  "result": null
  }
 ]
