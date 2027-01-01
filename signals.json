@@ -861,7 +861,7 @@
   "entry": 1017.9,
   "stop": 997.5419999999999,
   "target": 1058.616,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "ENAUSDT",
@@ -965,7 +965,7 @@
   "entry": 0.1085,
   "stop": 0.10633,
   "target": 0.11284000000000001,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "ONDOUSDT",
@@ -989,6 +989,6 @@
   "entry": 5.23e-05,
   "stop": 5.03e-05,
   "target": 5.6299999999999986e-05,
-  "result": null
+  "result": -4.02
  }
 ]
