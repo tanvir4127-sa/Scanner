@@ -950,5 +950,29 @@
   "stop": 95.71,
   "target": 103.62999999999998,
   "result": null
+ },
+ {
+  "symbol": "TSTUSDT",
+  "time": 1798823700000,
+  "entry": 0.00991,
+  "stop": 0.0097118,
+  "target": 0.0103064,
+  "result": null
+ },
+ {
+  "symbol": "XLMUSDT",
+  "time": 1798823700000,
+  "entry": 0.1085,
+  "stop": 0.10633,
+  "target": 0.11284000000000001,
+  "result": null
+ },
+ {
+  "symbol": "ONDOUSDT",
+  "time": 1798823700000,
+  "entry": 0.1413,
+  "stop": 0.138474,
+  "target": 0.14695200000000003,
+  "result": null
  }
 ]
