@@ -837,7 +837,7 @@
   "entry": 280.78,
   "stop": 275.16439999999994,
   "target": 292.0112,
-  "result": null
+  "result": 0.09
  },
  {
   "symbol": "JSTUSDT",
@@ -901,7 +901,7 @@
   "entry": 0.4098,
   "stop": 0.401604,
   "target": 0.426192,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "HEMIUSDT",
@@ -933,7 +933,7 @@
   "entry": 5.14,
   "stop": 5.0371999999999995,
   "target": 5.3456,
-  "result": null
+  "result": -2.2
  },
  {
   "symbol": "SOXSBUSDT",
