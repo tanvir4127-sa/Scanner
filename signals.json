@@ -909,6 +909,30 @@
   "entry": 0.00256,
   "stop": 0.002432,
   "target": 0.0028160000000000004,
+  "result": -5.2
+ },
+ {
+  "symbol": "PUMPUSDT",
+  "time": 1798810200000,
+  "entry": 0.003887,
+  "stop": 0.003725,
+  "target": 0.0042109999999999995,
+  "result": null
+ },
+ {
+  "symbol": "PENGUUSDT",
+  "time": 1798810200000,
+  "entry": 0.003651,
+  "stop": 0.003568,
+  "target": 0.003817,
+  "result": null
+ },
+ {
+  "symbol": "INJUSDT",
+  "time": 1798810200000,
+  "entry": 5.14,
+  "stop": 5.0371999999999995,
+  "target": 5.3456,
   "result": null
  }
 ]
