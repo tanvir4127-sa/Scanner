@@ -1029,6 +1029,22 @@
   "entry": 32.18,
   "stop": 31.2,
   "target": 34.14,
+  "result": 5.89
+ },
+ {
+  "symbol": "HYPEUSDT",
+  "time": 1798905600000,
+  "entry": 69.48,
+  "stop": 67.27,
+  "target": 73.90000000000002,
+  "result": null
+ },
+ {
+  "symbol": "UUSDT",
+  "time": 1798905600000,
+  "entry": 1.00063,
+  "stop": 0.9806173999999999,
+  "target": 1.0406552,
   "result": null
  }
 ]
