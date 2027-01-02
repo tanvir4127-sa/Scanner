@@ -1021,6 +1021,14 @@
   "entry": 0.1081,
   "stop": 0.1035,
   "target": 0.11730000000000002,
+  "result": -4.46
+ },
+ {
+  "symbol": "DASHUSDT",
+  "time": 1798903800000,
+  "entry": 32.18,
+  "stop": 31.2,
+  "target": 34.14,
   "result": null
  }
 ]
