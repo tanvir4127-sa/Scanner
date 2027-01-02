@@ -1014,5 +1014,13 @@
   "stop": 0.0626,
   "target": 0.06860000000000001,
   "result": null
+ },
+ {
+  "symbol": "ALGOUSDT",
+  "time": 1798888500000,
+  "entry": 0.1081,
+  "stop": 0.1035,
+  "target": 0.11730000000000002,
+  "result": null
  }
 ]
